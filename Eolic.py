@@ -1,6 +1,7 @@
 import numpy as np
 import streamlit as st
 import pandas as pd
+from sklearn.linear_model import LinearRegression
 
 st.write(''' # Predicción de eficiencia energética ''')
 st.image("Eolica.jpg", caption="Aerogenerador para estimar la eficiencia energética a partir de condiciones atmosféricas.")
